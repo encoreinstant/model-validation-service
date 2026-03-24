@@ -1,0 +1,12 @@
+services:
+  h2s-validation-api:
+    build: .
+    container_name: h2s-validation-api
+    ports:
+      - "8000:8000"
+    environment:
+      FLASK_HOST: 0.0.0.0
+      FLASK_PORT: 8000
+    volumes:
+      - ./data:/app/data
+      - ./validation_outputs:/app/validation_outputs
